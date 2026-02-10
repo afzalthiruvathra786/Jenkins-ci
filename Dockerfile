@@ -1,6 +1,6 @@
 FROM python:3.10-slim
 
-WORDIR /app
+WORKDIR /app
 
 COPY app.py .
 
