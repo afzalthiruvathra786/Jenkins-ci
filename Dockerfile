@@ -1,0 +1,8 @@
+FROM python:3.10-slim
+
+WORDIR /app
+
+COPY app.py .
+
+CMD ["python3", "app.py"]
+
